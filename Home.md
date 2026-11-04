@@ -15,3 +15,5 @@ Persönliche Navigation, Suche, Editoransichten und Functionality-Plugin-Informa
 ## Deutsch
 
 [Erste Schritte](Erste-Schritte) · [Anleitung](Anleitung) · [Fragen nach Themen](Fragen-nach-Themen)
+
+[Plugin website (English)](https://deckerwebplugins.com/en/plugins/wpcodebox-quicknav/) · [Plugin-Website (Deutsch)](https://deckerwebplugins.com/de/plugins/wpcodebox-quicknav/)
